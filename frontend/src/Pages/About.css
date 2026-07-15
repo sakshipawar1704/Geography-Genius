@@ -1,0 +1,143 @@
+/* src/components/About.css */
+
+.about-section {
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #a2d9ff 0%, #f6d365 100%);
+  position: relative;
+  overflow: hidden;
+  color: #fff; /* Ensure content is readable */
+
+    display: flex; /* Use flexbox for centering */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    min-height: 100vh; /* Make the section take up full viewport height */
+    padding: 20px;
+}
+
+/* Decorative Geography Elements */
+.about-section::before {
+ content: url('/public/images/geography-icons.jpg');
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  width: 100px;
+  height: auto;
+  opacity: 0.3;
+  animation: spin 50s linear infinite;
+}
+
+.about-section::after {
+  content: url('/public/images/geography-icons.jpg');
+  position: absolute;
+  bottom: 1px;
+  right: 500px;
+  width: 200px;
+  height: auto;
+  opacity: 0.3;
+  animation: spin 25s alternate-reverse infinite;
+}
+
+
+/* Add Map Markers */
+.map-marker {
+  position: absolute;
+  width: 100px;
+  height: 50px;
+  opacity: 0.5;
+}
+
+.marker1 {
+  top: 20%;
+  left: 30%;
+  animation: bounce 3s infinite;
+}
+
+.marker2 {
+  top: 60%;
+  left: 70%;
+  animation: bounce 3s infinite 1s;
+}
+
+.marker3 {
+  top: 40%;
+  left: 50%;
+  animation: bounce 3s infinite 2s;
+}
+
+/* Content Box */
+.about-content {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent background */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.about-content h1 {
+  color: #333;
+  font-size: 2.5rem;
+}
+
+.about-content p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+.about-content h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+.home-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 10px;
+  border-radius: 50%;
+  transition: transform 0.5s;
+}
+
+.home-icon:hover {
+  transform: scale(1.8);
+  background: rgba(255, 255, 255, 0.8);
+  color: #333;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@600&display=swap');
+
+.top-heading {
+    position: absolute;
+    top: 40px; /* Slightly adjusted for better spacing */
+    left: 50%; 
+    transform: translateX(-50%);
+    font-size: 4rem;
+    color: #0a2123; /* Deep teal for a premium look */
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.3); /* Stronger text shadow */
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    background: linear-gradient(45deg, #bb7f3b, #a30d44);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: glow 1.5s infinite alternate ease-in-out;
+    font: weight 100px;
+    font-weight: 700;
+}
+
+/* Smooth glowing animation */
+@keyframes glow {
+    from {
+        text-shadow: 3px 3px 15px rgba(156, 127, 93, 0.7);
+    }
+    to {
+        text-shadow: 3px 3px 20px rgba(110, 33, 61, 0.8);
+    }
+}

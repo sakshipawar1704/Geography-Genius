@@ -1,0 +1,93 @@
+
+
+  /* Instructions.css */
+.instructions-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    content: url('/public/images/bg-hp.jpg') no-repeat center center;
+    background-size: cover;
+
+  }
+  
+  .instructions-card {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    text-align: center;
+    display: flex; 
+    flex-direction: column;
+     align-items: center; 
+     justify-content: center;
+     border: 2px solid #5d1717;
+
+    backdrop-filter: blur(10px);
+  }
+
+  
+  .instructions-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #216131;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  }
+  
+  .instructions-list {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+    margin-bottom: 20px;
+    color: black;
+  }
+  
+  .instructions-list li {
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .instructions-button-group {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+  }
+  
+  .instructions-start-button, .instructions-back-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: transform 0.2s;
+  }
+  
+  .instructions-start-button {
+    background: #5e2915;
+    color: white;
+  }
+  
+  .instructions-back-button {
+    background: transparent;
+    border: 2px solid #0b0b0b;
+    color: #f2e9e9;
+    color: #0b0b0b;
+  }
+  
+  .instructions-start-button:hover, .instructions-back-button:hover {
+    transform: scale(1.05);
+  }
+  
+  .instructions-icon {
+    font-size: 20px;
+  }
+  

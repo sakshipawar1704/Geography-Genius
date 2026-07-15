@@ -1,0 +1,47 @@
+/* 🌌 Light Bulb Background Animation */
+.lightbulb-container {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+/* 💡 Light Bulb */
+.lightbulb {
+    width: 50px;
+    height: 70px;
+    background: black;
+    border-radius: 50%;
+    border: 2px solid white;
+    position: relative;
+    transition: background 0.5s, box-shadow 0.5s;
+}
+
+/* 💡 Light Bulb Wire */
+.lightbulb::before {
+    content: "";
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 6px;
+    height: 30px;
+    background: white;
+}
+
+/* Light ON Effect */
+.light-on .lightbulb {
+    background: yellow;
+    box-shadow: 0px 0px 50px yellow;
+}
+
+.click-text {
+    font-size: 18px;
+    color: white;
+    margin-top: 10px;
+    font-weight: bold;
+}

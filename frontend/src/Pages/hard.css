@@ -1,0 +1,408 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+.hard-quiz {
+  font-family: 'Poppins', sans-serif;
+  background: rgb(255, 182, 193);;
+  color: rgb(10, 10, 10);
+  text-align: center;
+  padding: 40px 20px;
+  align-items: flex-start; /* Moves content up */
+  min-height: 100vh;
+}
+.hard-hint-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* Space between icon and text */
+  text-align: center;
+  margin: 20px auto;
+  width: 100%;
+}
+/* Quiz Container */
+.hard-container {
+  margin-top: -20px !important;
+  max-width: 600px;
+  margin: auto;
+  padding: 10px 20px;
+  width: 600px;  /* Set a fixed width */
+  height: 560px; /* Set a fixed height */
+  background: rgba(88, 65, 68, 0.463);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(141, 32, 32, 0.3);
+}
+
+.hard-score-container h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #f0eaeb;
+  text-shadow: 2px 2px 5px rgba(255, 204, 0, 0.5);
+  margin-bottom: 15px;
+}
+
+
+/* Timer Styling */
+.hard-timer-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end; /* Aligns timer to the right */
+  gap: 10px; /* Adjust space between text and image */
+  position:relative;
+  top: 5.2px;  /* Adjust position from top */
+  right:3px; /* Adjust position from right */
+}
+
+.hard-timer-container.shake {
+  animation: shake 0.5s infinite;
+}
+
+
+.back-icon {
+  width: 120px;
+  margin-bottom: -40 !important;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.back-icon:hover {
+  transform: scale(1.1);
+}
+.hard-timer-image {
+  width: 70px;
+  height: 70px;
+  margin-right: 10px;
+}
+
+.hard-timer-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: #0a0909;
+}
+
+.hard-quiz-container{
+  margin: top 100px !important;
+}
+/* Question Box */
+.hard-quiz-container h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.hard-question-text {
+  font-size: 24px; /* Bigger for better readability */
+  font-weight: 800; /* Extra bold for clarity */
+  text-align: center;
+  padding: 15px;
+  overflow-y: auto;
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family:"Arial, Helvetica, sans-serif";
+  background-color:#030001;
+
+  letter-spacing: 1.2px; /* Makes text stand out */
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* Options Styling */
+.hard-options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.hard-option-button {
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  background: #222;
+  color: white;
+}
+
+.hard-option-button:hover {
+  background: #4CAF50;
+  transform: scale(1.05);
+}
+
+.hard-option-button.correct {
+  background: #4CAF50;
+}
+
+.hard-option-button.incorrect {
+  background: #FF3B30;
+}
+
+/* Buttons */
+.hard-button-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.hard-button {
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s ease-in-out;
+  margin-left: 50px;
+}
+
+.hard-button:hover {
+  transform: scale(1.05);
+}
+
+.hard-quit-button {
+  background: #c01e64;
+  color: white;
+}
+
+.hard-next-button {
+  background: #4848b3;
+  color: white;
+}
+
+.hard-quit-button:hover {
+  background: #c76587;
+}
+
+.hard-next-button:hover {
+  background: #471490;
+}
+
+/* Score Section */
+.hard-score-container {
+  margin-top: 15px !important;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  text-align: center;
+  background: linear-gradient(135deg, #1e1e1e, #333);
+  color: #ffcc00;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+  height:470px;
+}
+
+.hard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    border-radius: 40px;
+    margin-bottom: 15px;
+    margin-top: 5px;
+  }
+
+.hard-score-container h3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 10px 0;
+}
+
+.hard-score-container h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffcc00;
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.hard-button-group {
+  margin-top: 20px;
+}
+
+.restart-icon {
+  width: 10px;
+  height: 10px;
+  margin-top: -40px !important;
+  margin-bottom: -40px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.restart-icon:hover {
+  transform: scale(1.1) rotate(10deg);
+}
+  
+  .hard-score-display, .hard-coin-display {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffcc00;
+  }
+
+
+  .hard-button-levelpage {
+    background-color: #f8e5e3;
+    color: rgb(6, 4, 4);
+    border: black;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 10px;
+    margin-top: 3px;
+    margin-right: 50px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+  }
+
+  .hard-button, .hard-button-levelpage {
+    padding: 12px 24px; /* Bigger padding for larger buttons */
+    font-size: 18px; /* Increase text size */
+    width: 180px; /* Set a fixed width */
+    height: 50px; /* Set a fixed height */
+    border-radius: 8px; /* Rounded corners for better look */
+    font-weight: bold; /* Make text bold */
+  }
+  .button-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px; /* Adds spacing between icon and text */
+  }
+  
+  .hard-button-group {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Adds space between the restart image and button */
+  }
+  
+  .restart-icon {
+    width: 100px; /* Adjust the size */
+    height: 110px;
+    cursor: pointer; /* Makes it clickable */
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .restart-icon:hover {
+    transform: scale(1.1); /* Slightly enlarge on hover */
+  }
+  
+  .hard-button-levelpage:hover {
+    background-color: #a12929;
+  }
+  
+  .hard-button-levelpage:active {
+    transform: scale(0.95);
+
+  }
+  
+  .hard-button-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px; /* Adds space between buttons */
+    margin-top: 15px;
+    border-radius: 8px;
+
+  }
+  .disabled-option {
+    background-color: #d3d3d3; /* Grey faded */
+    color: #aaaaaa;
+    pointer-events: none; /* Prevent clicking */
+    opacity: 0.7;
+  }
+
+  .hint-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+  }
+  
+  .hard-hint-display {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+  }
+  
+  .hint-popup-image {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+  }
+
+  .hint-icon {
+    width: 55px;
+    height: 55px;
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .hint-icon:hover {
+    transform: scale(1.1);
+  }
+  
+  .hard-hint-display {
+    display: flex;
+    align-items: center;
+    margin-top: 5px;
+  }
+  
+  .hint-popup-image {
+    width: 50px;
+    height: 50px;
+    margin-right: 5px;
+  }
+  .hard-hint-text {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: white;
+  }
+  
+  
+
+
+  .hard-coin-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto; /* ✅ Centers it horizontally */
+    font-weight: 200;
+  }
+  
+  .hard-coin-icon {
+    width: 80px !important;
+    height: 80px !important;
+    margin-right: -15px;
+  }
+  
+  .hard-coins-earned {
+    font-size: 20px;
+    font-weight: bold;
+    color: hsl(53, 59%, 47%) !important;
+  }
+
+  .hard-total-coins {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #34495e;
+  }

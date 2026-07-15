@@ -1,0 +1,463 @@
+
+/* Timer Container - Positioned at the Top Left */
+.timer-container {
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    gap: 1 !important;
+    background: none !important;
+}
+
+/* Timer Image */
+.timer-image {
+    gap: 10px !important;
+    width: 100px !important;
+    height: 100px !important;
+    transition: transform 0.3s ease-in-out ;
+}
+
+/* Timer Text */
+.timer-text {
+    font-size: 20px;
+color: #030303;
+
+}
+
+/* Shake Animation when Timer is 5 seconds or Less */
+.shake {
+    animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+.easy-container {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #9feba7, #ace8a7);
+    margin: 0;
+    padding: -5px !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    background-size:cover; /* Add background-size: cover; */
+    background-position: center center; /* Add background-position: center center; */
+    background-repeat: no-repeat; /* Add background-repeat: no-repeat; */    
+
+}
+
+/* Quiz content area */
+.quiz-content {
+    width: 60%;
+    max-width:500px;
+    text-align: center;
+    padding: 70px;
+    border-radius: 15px;
+    background-color: #84bb66d6;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+   color: #030303;
+}
+
+/* Score container fixed to the top-right of the page */
+.easy-score-container {
+    position: fixed; /* Fixed positioning */
+    top: 20px;
+    right: 20px;
+    background-color: rgba(35, 48, 68, 0.8);    ;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Title Style */
+.easy-container h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    font-family: 'Bitter', serif;
+    text-transform: uppercase;
+}
+
+/* Button Styling */
+.easy-container button {
+    background: #73c7d8;
+    border: none;
+    padding: 15px 25px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+    margin: 10px;height: auto;
+}
+.total-coins h4,p{
+    font-size: 18px;
+    color: #2e4c60;
+}
+.champion {
+    font-size: 24px;
+    font-weight: bold;
+    color: #cd367f;  /* Gold color */
+    font-weight: 500;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); /* Shadow for a cool effect */
+    text-align: center;
+    animation: hint 1.5s infinite alternate;
+}
+
+/* easy- effect */
+@keyframes easy-button {
+    0% { text-shadow: 2px 2px 5px rgba(255, 215, 0, 0.5); }
+    100% { text-shadow: 4px 4px 10px rgba(255, 215, 0, 1); }
+}
+
+/* Hover and Click Animations for Button */
+.easy-container button:hover {
+    background: #0c501d !important;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+.easy-container button:active {
+    animation: pulse 0.5s ease-out;
+}
+
+/* Styling for Option Buttons (2-column layout) */
+.easy-container .options-container {
+    display:contents;
+    flex-direction: column; /* Stack options vertically */
+    align-items: center;
+    gap: 5px; /* Add spacing between options */
+    width: 100%;
+}
+/* Correct and Incorrect Answer Styling */
+.easy-container .option-button {
+    background: #57e286;
+    border: 2px solid transparent;
+    padding: 15px 25px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+    width: 100%; /* Ensure buttons take up full width in the grid cell */
+}
+
+  .coin-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto; /* ✅ Centers it horizontally */
+    font-weight: 200;
+  }
+  
+  .coin-icon {
+    width: 80px !important;
+    height: 80px !important;
+    margin-right: -15px;
+  }
+  
+  .coins-earned {
+    font-size: 20px;
+    font-weight: bold;
+    color: hsl(60, 14%, 3%) !important;
+  }
+
+  .total-coins {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #34495e;
+  }
+  
+ 
+
+/* Correct and Incorrect Answer Styling */
+.easy-container .option-button.correct {
+    background: #1cb556; /* Blue for correct answer */
+    border-color: #3a3a3a;
+}
+
+.easy-container .option-button.incorrect {
+    background: #ea202098; /* Red for incorrect answer */
+    border-color: #1e1313;
+}
+
+/* Disable button after selection */
+.easy-container button:disabled {
+    background: #D3D3D3;
+    cursor: not-allowed;
+}
+
+/* Animation for buttons */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Adding glow effect on Hover */
+.easy-container button:hover {
+    text-shadow: 0 0 10px rgb(0, 0, 0);
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    .easy-container h2 {
+        font-size: 20px;
+    }
+    .easy-container button {
+        padding: 12px 22px;
+        font-size: 16px;
+    }
+}
+
+.quiz-content h2 {
+    font-size: 28px;
+    font-weight: bold;
+    color: #8f803b;
+    text-shadow: 2px 2px 5px rgba(255, 204, 0, 0.5);
+    margin-bottom: 15px;
+  }
+  
+
+/* Timer Container - Positioned at the Top Left */
+.timer-container {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Timer Image */
+.timer-image {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* Timer Text */
+.timer-text {
+    font-size: 20px;
+}
+
+/* Shake Animation when Timer is 5 seconds or Less */
+.shake {
+    animation: shake 0.5s infinite;
+}
+
+/* Shake Keyframes */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+.easy-button-group {
+    display: flex;
+    justify-content: center; 
+    gap: 10px;/* Space between buttons */
+    margin-top: 20px; /* Adjust spacing from the content above */
+    align-items: center;
+
+
+}
+
+.easy-restart-button{
+    width: 200px;  /* Reduce image width */
+    height: 200px; /* Reduce image height */
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin-bottom: -5px;
+    margin-left: 80px;
+    transition: background 0.3s ease, transform 0.3s ease;
+
+}
+
+.easy-back-button {
+    background-color: #0d0c0c;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 600px;
+    gap: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+ .easy-back-button:hover {
+    background: #000000;
+    transform: scale(1.1);
+}
+
+.easy-restart-button:active {
+    animation: pulse 0.5s ease-out;
+}
+ 
+  .easy-restart-button:hover{
+    transform: scale(1.1); /* Slightly enlarge on hover */
+  }
+  
+  
+ 
+  .easy-button-container {
+    display: flex;
+    justify-content: center; /* Center buttons */
+    gap: 20px; /* Add spacing between buttons */
+  }
+  
+  .easy-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .quiz-nav-buttons {
+    display: flex;
+    justify-content: space-between; /* Ensures buttons are at opposite ends */
+    width: 100%;
+    margin-top: 5px;
+    padding: 0 20px; /* Add some padding to keep buttons from touching edges */
+}
+
+.easy-quit-button,
+.easy-next-button {
+    width: 120px; /* Ensure uniform button size */
+    text-align: center;
+}
+
+
+.easy-quit-button {
+    background: #bf6764; /* Red color for Quit */
+    padding: 10px 12px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s ease-in-out;
+}
+
+.easy-quit-button:hover {
+    background: #890804;
+}
+
+.easy-next-button {
+    background: #5bc0de; /* Blue color for Next */
+    padding: 12px 100px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: background 0.3s ease-in-out;
+}
+
+.easy-next-button:hover {
+    background: #31b0d5;
+}
+
+
+  
+  .easy-back-button {
+    padding: 20px 50px !important; /* Further reduce padding */
+    font-size: 20px !important; /* Make text smaller */
+    background: #922020cb !important; /* Tomato color */
+    color: white !important;
+    border: black !important;
+    border-radius: 15px !important; /* Slightly rounded corners */
+    cursor: pointer !important;
+    transition: all 0.3s ease-in-out !important;
+    width: auto !important; /* Prevents forced width */
+    min-width: 100px !important; /* Ensures button is not too small */
+    display: inline-block !important; /* Keeps it from stretching */
+    text-align: center !important;
+    margin-left: 10px !important;
+    margin-bottom: -5px !important;
+}
+
+.easy-hint-button :hover{
+    background: #900e3b !important;
+}
+.easy-back-button:hover {
+    background: #b85b35 !important; /* Slightly darker on hover */
+}
+
+.easy-back-button:active {
+    background: #090404 !; /* Even darker when clicked */
+}
+
+
+.easy-hint-button{
+    max-width: fit-content;
+    padding-left:20px !important;
+    margin-left: 80px !important;
+    margin-right:80px !important;
+    background: #000000 !important;
+    
+}
+
+.hint-text {
+    color: #0b0303;
+font: bold;
+    font-size: 16px;
+    border: #3a3a3a;
+    font-weight: 500;
+    padding: 2px;
+    background: #b8e199 ;
+    border-left: 5px solid #f2f4f5;
+    border-radius: 5px;
+    margin-top: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+
+  .hint-label {
+    font-weight: bold;
+    color: #004c80;
+    
+  }
+
+ 

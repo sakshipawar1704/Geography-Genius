@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  padding: 0;
+  /*background: linear-gradient(to top, #a6b5d1, #225c61, rgb(25, 39, 52));*/
+  color: #fff;
+  overflow: hidden;
+  justify-content: flex-start; /* Aligns content towards the top */
+  background-size:cover; /* Add background-size: cover; */
+  background-position: center center; /* Add background-position: center center; */
+  background-repeat: no-repeat; /* Add background-repeat: no-repeat; */
+  background-image: url('/public/images/bg-hp.jpg') ;
+  ;
+}
+.hero-logo {
+  width: 150px; /* Adjust as needed */
+  height: auto;
+  margin-bottom: 10px;
+  filter: drop-shadow(2px 2px 5px rgba(0, 0, 0, 0.5));
+
+
+}
+
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+
+.hero-banner {
+  width: 100%;
+  height: 40%;
+  background-size: cover; /* Ensures the image covers the entire area */
+  background-position: center; /* Centers the image */
+  background-repeat: no-repeat; /* Prevents the image from repeating */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  background-image: url('/public/images/bg-gg.jpg');
+}
+
+
+.hero-title {
+  font-size: 4rem; /* Bigger for more impact */
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #502c21; /* Change this to your desired color */
+  background: linear-gradient( #13395a, #1f195d);
+  background-size: 300%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  letter-spacing: 2px;
+  padding: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+
+/* Button */
+.hero-button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #070707;
+  background-color: #2f231f;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(4, 19, 30, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+
+.hero-button:hover {
+  transform: scale(1.1);
+  background-color: #ff5722;
+}
+/* ✅ Style the welcome section */
+.welcome-section {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+
+/* ✅ Circular Profile Picture */
+.profile-pic {
+  width: 80px; /* Adjust size as needed */
+  height: 80px;
+  border-radius: 50%; /* Makes the image circular */
+  border: 3px solid #007bff; /* Blue border around the avatar */
+  object-fit: cover; /* Ensures the image covers the entire circle */
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+
+.profile-pic:hover {
+  transform: scale(1.1); /* Slight zoom effect on hover */
+}
+
+
+
+
+/* Cards Section */
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: -80px; /* Move it up */
+  position: relative;
+  top: -12%;
+  z-index: 10; /* Ensures it stays above the background */
+}
+
+
+/* Individual Card */
+
+
+.card {
+  width: 200px;
+  height: 250px;
+  background: rgba(232, 225, 225, 0.1);
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+
+
+
+.welcome-text {
+  font-size: 20px;
+  font-family: 'Pacifico', cursive;
+  font-weight: bold;
+  color: #ff3560; /* Stylish orange color */
+  animation: fadeIn 2s ease-in-out, bounce 1.5s infinite alternate;
+text-shadow: 2px 2px black;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Bouncing animation */
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(5px);
+  }
+}
+
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.card-icon {
+  font-size: 4rem;
+  margin-bottom: 15px;
+}
+
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #143f3a;
+  text-decoration: underline #123540;
+}
+
+
+.card-description {
+  font-size: 0.9rem;
+  color: #041628;
+  font-style: oblique;
+  font-weight: bolder;
+}

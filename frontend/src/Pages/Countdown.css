@@ -1,0 +1,66 @@
+/* Basic styling for countdown */
+.countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url('/public/images/BG.gif') no-repeat ;
+    color: rgb(63, 3, 18);
+    font-family:'Times New Roman';
+    font-weight: bold;
+    position: relative;
+    overflow: hidden;
+    text-align: 20px;
+    background-position: center;
+    font-weight: bolder;
+  }
+  
+  .countdown-text {
+    position: absolute; /* Change position to absolute */
+    top: 0%; /*Position from top */
+    left: 50%; /* Position from left */
+    transform: translate(-50%, -50%); /* Center the text */
+    font-size: 10rem;
+    animation: countdownAnimation 1s ease-out infinite;
+    opacity: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  }
+  .quote-text {
+    position: absolute; /* Change position to absolute */
+    top: 2%; /* Move quote text a bit lower */
+    left: 12%; /* Position from left */
+    transform: translate(-50%, -50%); /* Center the text */
+    font-size: 3rem;
+    font-style: italic;
+    color: #983f4b;
+    animation: fadeIn 3s ease-out;
+    opacity: 0;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  }
+  @keyframes countdownAnimation {
+    0% {
+      opacity: 0;
+      transform: scale(1.5);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+  }
+  
+  /* Fade-in animation for the quote */
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

@@ -1,0 +1,231 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Rajdhani:wght@500&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Rajdhani', sans-serif;
+    background-color: #ba6c0c; /* Parchment beige */
+}
+
+/* 🌍 Background Styling */
+.login-container {
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    height: 100vh; 
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background-image: url('/public/images/login-page.png');
+    image-resolution: vertical;
+}
+
+.form-container {
+    background: rgb(251, 250, 252); /* White background */
+    padding: 40px;
+    border-radius: 15px; /* Rounded corners */
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    width: 420px; /* Adjust width */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    color: #000504;
+}
+
+/* 📜 Vintage Styled Form Box */
+.form-box {
+    background: rgba(212, 163, 115, 0.95); /* Golden sand */
+    padding: 50px;
+    border-radius: 12px;
+    border: 3px solid #E76F51; /* Burnt orange border */
+    box-shadow: 0px 10px 30px rgba(0, 77, 64, 0.5); /* Dark teal shadow */
+    animation: fadeIn 1s ease-in-out, bounceIn 1s ease-out;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px; /* Space between input fields and button */
+}
+
+/* 🔥 Title Styling */
+.login-title {
+    font-size: 2.4rem;
+    font-family: 'Lora', serif; /* Elegant, vintage font */
+    color: #1D3557; /* Deep navy */
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* 🎯 Subtitle with Emoji */
+.login-subtitle {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #004D40; /* Dark teal */
+    margin-bottom: 30px;
+    font-style: italic;
+}
+
+.login-subtitle::before {
+    content: "🔑";
+    margin-right: 10px;
+    font-size: 1.4rem;
+}
+
+/* ✨ Input Fields */
+.input-group {
+    position: relative;
+    width: 100%; /* Ensures full width */
+}
+
+.input-group input {
+    width: 90%; /* Makes the input take up 100% width */
+    padding: 12px 12px 12px 40px;
+    border: 2px solid #004D40; /* Dark teal border */
+    border-radius: 8px;
+    outline: none;
+    font-size: 0.95rem;
+    background: #FAE1C3; /* Parchment beige */
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #1D3557; /* Deep navy when focused */
+    background: white;
+    box-shadow: 0px 0px 12px rgba(29, 53, 87, 0.5);
+}
+
+/* ✨ Add Emoji to Input Field */
+.input-group input::before {
+    content: "🔐";
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    font-size: 1.3rem;
+    color: #E76F51; /* Burnt orange */
+}
+
+/* 🔐 Password Toggle */
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #E76F51;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.toggle-password:hover {
+    color: #FF8C69;
+}
+
+.login-button {
+    width: 90%; /* Make it responsive */
+    max-width: 320px; /* Set a reasonable max width */
+    padding: 12px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-align: center;
+    background: #E76F51; /* Keep the burnt orange color */
+    color: white;
+    border: none;
+    border-radius: 50px; /* Fully rounded edges */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px auto; /* Center the button */
+    transition: all 0.3s ease-in-out;
+}
+
+.login-button:hover {
+    background: #FF8C69; /* Lighter burnt orange on hover */
+    transform: scale(1.05);
+}
+.login-button::before {
+    content: "🚀";
+    margin-right: 10px;
+    font-size: 1.4rem;
+    transition: all 0.3s ease;
+}
+
+/* 🔁 Redirect Links */
+.redirect-text {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #000504;
+}
+
+.redirect-text a {
+    color: #1D3557; /* Deep navy */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.redirect-text a:hover {
+    text-decoration: underline;
+    color: #FF8C69;
+}
+
+/* 🎭 Animation for Smooth Appearance */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* 🎭 Bouncing Animation for Form Box */
+@keyframes bounceIn {
+    0% { opacity: 0; transform: scale(0.8); }
+    50% { opacity: 1; transform: scale(1.1); }
+    100% { opacity: 1; transform: scale(1); }
+}
+
+/* 🎬 Shake Animation for Input Fields (Failed Login) */
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
+
+/* 🌟 Shake Effect when Failed Login */
+.shake {
+    animation: shake 0.5s ease-in-out;
+}
+
+/* 📌 Responsive Design */
+@media screen and (max-width: 768px) {
+    .form-box {
+        width: 90%;
+    }
+
+    .login-title {
+        font-size: 1.8rem;
+    }
+
+    .login-subtitle {
+        font-size: 1rem;
+    }
+
+    .login-button {
+        font-size: 1rem;
+    }
+}
+
+
+.signup-link{
+
+color: #000504;}

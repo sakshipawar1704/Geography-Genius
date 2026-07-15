@@ -1,0 +1,402 @@
+/* Medium Quiz Styles */
+.medium-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f2dccb;
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  position: relative;
+  top: -1px;
+
+}
+
+
+.medium-score-container{
+  position: absolute; /* Ensures it can move freely */
+  top: 20px; /* Adjust for proper spacing */
+  right: 20px; /* Moves it to the extreme right */
+  display: flex;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: rgb(5, 5, 2);
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border-radius: 15px;
+  z-index: 100; /* Ensures it's above other elements */
+}
+.medium-timer-container{
+margin-right: 1300px;
+margin-top:50px;
+gap: none !important;
+
+}
+.medium-timer-image {
+  width: 100px;
+
+}
+
+.medium-timer-text {
+  color: #000000;
+  font-size: 22px;
+  font-weight: bold;
+  gap: none !important;
+}
+
+.medium-quiz-container {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  width: 80% fixed;
+  margin-top: -2px !important;
+ 
+}
+.medium-quiz-content {
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  padding: 100px;
+  border-radius: 15px;
+  background-color: #f8a488;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+ /* animation: fadeIn 1s ease-in-out;*/
+ color: #030303;
+ margin-top: -180px !important;
+}
+
+.medium-quiz-container h2 {
+  color: #0a3235;
+  font-size: 24px; /* Increase font size for emphasis */
+  font-weight: bold; /* Make it bold */
+  text-align: center; /* Center align the question */
+  margin-bottom: 20px; /* Add some spacing below */
+  font-family:'Times New Roman', Times, serif; /* Use a clean, modern font */
+}
+
+.medium-options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.medium-option-button {
+  background: #e87c10ce;
+  border: none;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.medium-option-button:hover {
+  background: #000000;
+  transform: scale(1.05);
+}
+
+.medium-correct {
+  background: #2ecc71 !important;
+  animation: correct-glow 1s infinite alternate;
+}
+
+.medium-incorrect {
+  background: #e74c3c !important;
+}
+
+@keyframes correct-glow {
+  from {
+    box-shadow: 0 0 10px #2ecc71;
+  }
+  to {
+    box-shadow: 0 0 20px #27ae60;
+  }
+}
+
+.medium-quiz-completed {
+  background: rgba(212, 104, 10, 0.63);
+  padding: 100px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.medium-quiz-completed h2 {
+  font-size: 28px;
+}
+
+.medium-quiz-completed button {
+  background: #063d67;
+  border: none;
+  padding: 15px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.3s ease;
+}
+
+.medium-quiz-completed button:hover {
+  background: #7a4242;
+  transform: scale(1.05);
+}
+
+
+.medium-button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.medium-next-button, .medium-quit-button {
+  background: #b91d28;
+  border: none;
+  padding: 12px 20px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.medium-score-container {
+  text-align: center;
+  background: linear-gradient(135deg, #a94d50, #d3522e);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  margin: auto;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+.medium-score-heading {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+.medium-score-box {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.score-text, .coins-text, .level-coins {
+  font-size: 18px;
+  color: #fff;
+  margin: 5px 0;
+}
+
+.score-text span, .coins-text span, .level-coins span {
+  font-weight: bold;
+  color: #ffd700;
+}
+
+.message {
+  font-size: 16px;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 8px;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+/*.medium-restart-button, .medium-back-button {
+
+  font-size: 16px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin: 10px;
+  width: 80%;
+  max-width: 250px;
+}
+*/
+
+.medium-back-button {
+  margin-top: -146px !important;
+  margin-left: 300px !important;
+  margin-bottom: 10px !important;
+  height: 150px !important;
+  width: 150px !important;
+}
+
+.medium-restart-button{
+  width: 9px;
+  height: 9px;
+  margin-left: 100px !important;
+  margin-top: 20px !important;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out;
+}
+
+.medium-restart-button:hover {
+  transform: scale(1.1) rotate(10deg);
+}
+  
+.medium-restart-button:hover, .medium-back-button:hover {
+  transform: scale(1.1);
+}
+
+.medium-back-button {
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+
+}
+
+.medium-back-button:hover {
+  transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.medium-quiz-completed h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ecd25e;
+  text-shadow: 2px 2px 5px rgba(255, 204, 0, 0.5);
+  margin-bottom: 15px;
+}
+
+
+.medium-quiz-completed h4 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4d4005;
+  justify-content: center;
+  text-align: center;
+  text-shadow: 2px 2px 5px rgba(255, 204, 0, 0.5);
+  margin-bottom: 15px;
+  background: rgb(240, 241, 171);
+}
+.medium-next-button:hover {
+  background: #c61010;
+  transform: scale(1.05);
+}
+
+.medium-quit-button {
+  background: #2d71a5;
+}
+
+.medium-quit-button:hover {
+  background: #980f02;
+  transform: scale(1.05);
+}
+
+.medium-disabled {
+  background-color: #d3d3d3; /* Faded grey */
+  color: #aaaaaa;
+  pointer-events: none; /* Prevent clicking */
+  opacity: 0.6;
+}
+
+
+
+.medium-restart-button:active, .medium-back-button:active {
+  transform: scale(0.95);
+}
+
+
+.medium-hint-image {
+  width: 70px; /* Adjust size */
+  height: 70px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.medium-hint-image:hover {
+  transform: scale(1.1);
+}
+
+.medium-hints-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column; /* Stack image & text */
+  margin-top: 20px;
+}
+
+
+.medium-hint-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: rgb(97, 40, 40);
+  margin-top: 10px;
+  text-align: center;
+}
+
+.medium-coin-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px auto; /* ✅ Centers it horizontally */
+  font-weight: 200;
+}
+
+.medium-coin-icon {
+  width: 80px !important;
+  height: 80px !important;
+  margin-right: -15px;
+}
+
+.medium-coins-earned {
+  font-size: 20px;
+  font-weight: bold;
+  color: hsl(40, 5%, 12%) !important;
+}
+
+.medium-total-coins {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #34495e;
+}
+
+
+.medium-restart-button,
+.medium-back-button {
+  width: 100px;
+  height: auto;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+  margin: 10px;
+}
+
+.medium-restart-button:hover,
+.medium-back-button:hover {
+  transform: scale(1.1);
+}
+
+.medium-restart-button {
+  display: block;
+  margin: 20px auto;
+}
+
+.medium-back-button {
+  display: block;
+  margin: 10px auto;
+}
